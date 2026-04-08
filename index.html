@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CredFácil - O Crédito Que Você Merece</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Abstract BG -->
+    <div class="bg-shape bg-shape1"></div>
+    <div class="bg-shape bg-shape2"></div>
+    <div class="bg-shape bg-shape3"></div>
+
+    <div class="app-container">
+        <!-- ==============================
+             SCREEN 1: UPGRADED LANDING PAGE
+             ============================== -->
+        <div id="screen-landing" class="screen view-active landing-screen">
+            <nav class="landing-nav glass-panel slide-down">
+                <div class="logo-box-mini">
+                    <i class="fa-solid fa-bolt"></i> <span>CredFácil</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#" onclick="event.preventDefault()">Visão Geral</a>
+                    <a href="#" onclick="event.preventDefault()">Taxas</a>
+                    <a href="#" onclick="event.preventDefault()">Segurança</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="btn-outline" onclick="app.switchScreen('screen-login')">Entrar</button>
+                    <button class="btn-primary" onclick="app.switchScreen('screen-login')">Abra sua Conta</button>
+                </div>
+            </nav>
+
+            <div class="glow-orb hero-glow-1"></div>
+
+            <div class="landing-content container-centered">
+                <div class="hero-split">
+                    <div class="hero-left fade-up">
+                        <div class="badge-new">
+                            <span class="pulse-dot"></span> Nossa IA aprova PF e PJ em 30s
+                        </div>
+                        <h1 class="hero-title">Inteligência Financeira para <span>Acelerar</span> Seus Planos.</h1>
+                        <p class="hero-subtitle">Desbloqueie seu crédito sem burocracia. Analisamos seu perfil ao vivo e nossa engine constrói a taxa ideal para sua pessoa física ou empresa.</p>
+                        <div class="hero-actions">
+                            <button class="btn-primary large" onclick="app.switchScreen('screen-login')">
+                                Solicite Seu Crédito Livre <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                            <span class="secure-text"><i class="fa-solid fa-lock text-success"></i> 100% Digital e Seguro</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-right fade-in-right">
+                        <div class="floating-widget">
+                            <div class="widget-card glass-panel">
+                                <div class="widget-header">
+                                    <div class="w-avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <p class="w-name">Análise Concluída</p>
+                                        <p class="w-status text-success"><i class="fa-solid fa-check-circle"></i> Pré-Aprovado</p>
+                                    </div>
+                                    <div class="w-score">Score: 840</div>
+                                </div>
+                                <div class="widget-body">
+                                    <p class="w-label">Limite Disponibilizado</p>
+                                    <h2 class="w-amount">R$ 50.000</h2>
+                                </div>
+                                <div class="widget-footer">
+                                    <div class="w-rating">
+                                        Rating <strong class="text-success">A+</strong>
+                                    </div>
+                                    <div class="w-graph">
+                                        <div class="w-bar r1"></div>
+                                        <div class="w-bar r2"></div>
+                                        <div class="w-bar r3"></div>
+                                        <div class="w-bar r4"></div>
+                                    </div>
+                                </div>
+                                <div class="floating-badge badge-glow">
+                                    <i class="fa-solid fa-fire"></i> Taxa Especial
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trusted-banner fade-up delay-1">
+                    <p>MUITAS EMPRESAS E DADOS INTEGRADOS PARA SUA ANÁLISE</p>
+                    <div class="logos-row">
+                        <i class="fa-brands fa-aws"></i>
+                        <i class="fa-solid fa-building-columns"></i>
+                        <i class="fa-brands fa-google"></i>
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <i class="fa-solid fa-chart-line"></i>
+                        <i class="fa-brands fa-cc-mastercard"></i>
+                    </div>
+                </div>
+
+                <div class="features-section fade-up delay-2">
+                    <div class="text-center">
+                        <h2 class="section-heading-lg">Por que escolher  o <span>Motor CredFácil?</span></h2>
+                    </div>
+                    <div class="cards-grid modern-grid">
+                        <div class="stat-card glass-panel group-pf hover-glow">
+                            <div class="stat-icon"><i class="fa-solid fa-bolt text-accent"></i></div>
+                            <div class="stat-info">
+                                <h3>Engine Ultra Rápida</h3>
+                                <p>Sem filas. Informe seus dados e o resultado sai na mesma tela, utilizando métricas atualizadas de score.</p>
+                            </div>
+                        </div>
+                        <div class="stat-card glass-panel group-pj hover-glow">
+                            <div class="stat-icon"><i class="fa-solid fa-shield-halved text-primary"></i></div>
+                            <div class="stat-info">
+                                <h3>Risk-Based Pricing</h3>
+                                <p>Juros personalizados. Bom pagador paga menos, um modelo que fomenta o crescimento sustentável.</p>
+                            </div>
+                        </div>
+                        <div class="stat-card glass-panel group-sim hover-glow">
+                            <div class="stat-icon"><i class="fa-solid fa-chart-pie text-success"></i></div>
+                            <div class="stat-info">
+                                <h3>Simuladores em Mãos</h3>
+                                <p>Gráficos interativos em juros compostos para você se planejar e entender a amortização antes de pedir.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==============================
+             SCREEN 2: LOGIN
+             ============================== -->
+        <div id="screen-login" class="screen hidden">
+            <div class="login-wrapper">
+                <div class="login-card glass-panel">
+                    <div class="text-center">
+                        <div class="logo-box-mini center"><i class="fa-solid fa-bolt"></i></div>
+                        <h2>Acessar Área do Cliente</h2>
+                        <p class="text-muted">Acesse o portal e peça seu crédito</p>
+                    </div>
+                    <form id="form-login" onsubmit="event.preventDefault(); app.performLogin();">
+                        <div class="input-group">
+                            <label>Seu E-mail ou CPF</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" placeholder="digite qualquer coisa" required>
+                            </div>
+                        </div>
+                        <div class="input-group" style="margin-top: 1rem;">
+                            <label>Senha</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" placeholder="digite qualquer coisa" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary full-width" style="margin-top: 2rem;">Entrar no Portal <i class="fa-solid fa-right-to-bracket"></i></button>
+                    </form>
+                    <div class="text-center" style="margin-top: 1.5rem;">
+                        <a href="#" class="link-muted" onclick="app.switchScreen('screen-landing')">Voltar para o Início</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==============================
+             SCREEN 3: CLIENT DASHBOARD
+             ============================== -->
+        <div id="screen-dashboard" class="screen hidden">
+            <div class="dashboard-layout">
+                <aside class="sidebar glass-panel">
+                    <div class="sidebar-header">
+                        <div class="logo-box">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h2>Cred<span>Fácil</span></h2>
+                    </div>
+                    
+                    <p class="nav-label">PORTAL DO CLIENTE</p>
+                    <ul class="nav-menu">
+                        <li class="nav-item active" data-target="dash-historico">
+                            <div class="nav-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                            <span>Meu Histórico</span>
+                        </li>
+                        <li class="nav-item" data-target="dash-novo">
+                            <div class="nav-icon"><i class="fa-solid fa-plus-circle"></i></div>
+                            <span>Pedir Crédito</span>
+                        </li>
+                        <li class="nav-item" data-target="dash-simulador">
+                            <div class="nav-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <span>Simular Parcelas</span>
+                        </li>
+                    </ul>
+
+                    <div class="sidebar-footer">
+                        <div class="user-profile glass-panel-inner" onclick="app.logout()" style="cursor: pointer;" title="Sair do Sistema">
+                            <img src="https://api.dicebear.com/6.x/avataaars/svg?seed=Lucky" alt="Avatar" class="avatar">
+                            <div class="user-info">
+                                <p class="user-name">Cliente Exclusivo</p>
+                                <p class="user-role"><i class="fa-solid fa-power-off"></i> Fechar Sessão</p>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <main class="main-content">
+                    <!-- Sub-view: Histórico -->
+                    <section id="dash-historico" class="content-section active">
+                        <div class="section-header">
+                            <h1>Minhas Solicitações</h1>
+                            <p>Acompanhe todos os seus pedidos de crédito feitos no sistema CredFácil.</p>
+                        </div>
+                        <div class="glass-panel" style="padding: 2.5rem;">
+                            <div class="table-actions" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+                                <h3 style="font-size:1.3rem;">Extrato de Pedidos</h3>
+                                <button class="btn-primary" onclick="document.querySelector('[data-target=\'dash-novo\']').click()"><i class="fa-solid fa-plus"></i> Novo Pedido</button>
+                            </div>
+                            <div class="table-container">
+                                <table class="premium-table" id="history-table">
+                                    <thead>
+                                        <tr>
+                                            <th style="text-align: left;">Data</th>
+                                            <th style="text-align: left;">Produto / Modalidade</th>
+                                            <th style="text-align: center;">Valor Total (R$)</th>
+                                            <th style="text-align: right;">Decisão do Motor</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="history-body">
+                                        <!-- Rendered via JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Sub-view: Novo Pedido -->
+                    <section id="dash-novo" class="content-section">
+                        <div class="section-header">
+                            <h1>Avaliação de Crédito (Ao Vivo)</h1>
+                            <p>Preencha os dados e nosso Motor Mapeará seus Riscos Financeiros e aprovará seu limite.</p>
+                        </div>
+                        
+                        <div class="main-split">
+                            <div class="form-container glass-panel">
+                                
+                                <div class="tabs-container" style="display: flex; gap: 10px; margin-bottom: 25px;">
+                                    <button class="btn-primary" id="btn-tab-pf" onclick="app.switchForm('pf')" type="button"><i class="fa-solid fa-user"></i> Sou Indivíduo (PF)</button>
+                                    <button class="btn-outline" id="btn-tab-pj" onclick="app.switchForm('pj')" type="button"><i class="fa-solid fa-city"></i> Sou Empresa (PJ)</button>
+                                </div>
+
+                                <!-- Form PF -->
+                                <div id="wrapper-pf" class="form-wrapper">
+                                    <form id="form-novo-pedido">
+                                        <h3 class="form-title">Pessoa Física - Dados do Cliente</h3>
+                                        <div class="input-line two-cols">
+                                            <div class="input-group">
+                                                <label>Nome Completo (Apenas letras)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-user"></i>
+                                                    <input type="text" id="cli-nome" placeholder="Ex: João da Silva" required>
+                                                </div>
+                                            </div>
+                                            <div class="input-group">
+                                                <label>CPF (000.000.000-00)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-id-card"></i>
+                                                    <input type="text" id="cli-cpf" placeholder="000.000.000-00" required>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="input-line two-cols">
+                                            <div class="input-group">
+                                                <label>Renda Comprovada (R$)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-wallet"></i>
+                                                    <!-- Changed numeric inputs to text for mask application -->
+                                                    <input type="text" id="cli-renda" placeholder="R$ 5.000,00" required>
+                                                </div>
+                                            </div>
+                                            <div class="input-group">
+                                                <label>Despesas Atuais Mensais (R$)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-receipt"></i>
+                                                    <input type="text" id="cli-divida" placeholder="R$ 500,00" required>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="input-line two-cols">
+                                            <div class="input-group">
+                                                <label>Quanto Dinheiro Deseja (R$)?</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-hand-holding-dollar"></i>
+                                                    <input type="text" id="cli-valor" placeholder="R$ 15.000,00" required>
+                                                </div>
+                                            </div>
+                                            <div class="input-group">
+                                                <label>Prazo de Pagamento (Meses)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-regular fa-calendar"></i>
+                                                    <input type="text" id="cli-prazo" placeholder="Ex: 24" required>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <button type="submit" class="btn-primary full-width pop-btn" style="margin-top:1rem;">Analisar e Solicitar <i class="fa-solid fa-microchip"></i></button>
+                                    </form>
+                                </div>
+
+                                <!-- Form PJ -->
+                                <div id="wrapper-pj" class="form-wrapper" style="display: none;">
+                                    <form id="form-novo-pj">
+                                        <h3 class="form-title">Pessoa Jurídica - Balanço Cíclico</h3>
+                                        <div class="input-line two-cols">
+                                            <div class="input-group">
+                                                <label>Razão Social (Apenas Letras)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-building"></i>
+                                                    <input type="text" id="pj-nome" placeholder="Ex: CredFácil Agência" required>
+                                                </div>
+                                            </div>
+                                            <div class="input-group">
+                                                <label>CNPJ Empresa</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-id-card-clip"></i>
+                                                    <input type="text" id="pj-cnpj" placeholder="00.000.000/0001-00" required>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="input-line two-cols">
+                                            <div class="input-group">
+                                                <label>Ativo Circulante Mensal (R$)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-arrow-trend-up"></i>
+                                                    <input type="text" id="pj-ativo" placeholder="R$ 50.000,00" required>
+                                                </div>
+                                            </div>
+                                            <div class="input-group">
+                                                <label>Passivo Circulante Mensal (R$)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-arrow-trend-down"></i>
+                                                    <input type="text" id="pj-passivo" placeholder="R$ 30.000,00" required>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="input-line two-cols">
+                                            <div class="input-group">
+                                                <label>Patrimônio Líquido (R$)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-vault"></i>
+                                                    <input type="text" id="pj-patrimonio" placeholder="R$ 200.000,00" required>
+                                                </div>
+                                            </div>
+                                            <div class="input-group">
+                                                <label>Dívida Bruta Acumulada (R$)</label>
+                                                <div class="input-wrapper">
+                                                    <i class="fa-solid fa-receipt"></i>
+                                                    <input type="text" id="pj-divida" placeholder="R$ 80.000,00" required>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="input-line">
+                                            <div class="input-group">
+                                                <label>Colateral Específico (Garantia Real)</label>
+                                                <div class="input-wrapper select-wrapper">
+                                                    <i class="fa-solid fa-house-lock"></i>
+                                                    <select id="pj-garantia">
+                                                        <option value="imovel">Sim - Alienação Fiduciária de Imóvel/Veículo</option>
+                                                        <option value="aval">Apenas Aval Solidário dos Sócios</option>
+                                                        <option value="nenhuma">Nenhuma Garantia Ofertada</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <button type="submit" class="btn-primary full-width pop-btn" style="margin-top:1rem;">Processar Balanço PJ <i class="fa-solid fa-server"></i></button>
+                                    </form>
+                                </div>
+                            </div>
+
+                            <div id="result-novo" class="result-container glass-panel hidden"></div>
+                        </div>
+                    </section>
+
+                    <!-- Sub-view: Simulador (From previous logic) -->
+                    <section id="dash-simulador" class="content-section">
+                        <div class="section-header">
+                            <h1>Simulador Price Integrado</h1>
+                            <p>Entenda exatamente quanto você vai pagar. Gráficos de Juros Compostos.</p>
+                        </div>
+                        
+                        <div class="simulator-layout">
+                            <div class="form-container glass-panel sticky-panel">
+                                <h3 class="form-title"><i class="fa-solid fa-sliders"></i> Taxas</h3>
+                                <form id="form-simulador">
+                                    <div class="input-line">
+                                        <div class="input-group">
+                                            <label>Valor Financiado (R$)</label>
+                                            <div class="input-wrapper">
+                                                <i class="fa-solid fa-money-check-dollar"></i>
+                                                <input type="text" id="sim-valor" placeholder="R$ 10.000,00" required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="input-line">
+                                        <div class="input-group">
+                                            <label>Juros Mensal (%)</label>
+                                            <div class="input-wrapper">
+                                                <i class="fa-solid fa-percentage"></i>
+                                                <input type="text" id="sim-taxa" placeholder="1.8" required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="input-line">
+                                        <div class="input-group">
+                                            <label>Meses (N)</label>
+                                            <div class="input-wrapper">
+                                                <i class="fa-solid fa-hourglass-half"></i>
+                                                <input type="text" id="sim-meses" placeholder="24" required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn-primary full-width pop-btn" style="margin-top:1rem;">Renderizar Gráfico <i class="fa-solid fa-chart-column"></i></button>
+                                </form>
+                            </div>
+                            
+                            <div class="chart-and-table glass-panel hidden" id="result-sim">
+                                <div class="sim-kpis">
+                                    <div class="kpi-box">
+                                        <p>Mensalidade</p>
+                                        <h2 id="kpi-parcela" class="color-primary">R$ 0,00</h2>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <p>Montante Total</p>
+                                        <h2 id="kpi-total">R$ 0,00</h2>
+                                    </div>
+                                    <div class="kpi-box">
+                                        <p>Custos e Juros</p>
+                                        <h2 id="kpi-juros" class="color-warning">R$ 0,00</h2>
+                                    </div>
+                                </div>
+        
+                                <div class="chart-container">
+                                    <canvas id="simChart"></canvas>
+                                </div>
+                                
+                                <div class="table-container" style="max-height:300px">
+                                    <table class="premium-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Mês</th>
+                                                <th>Da Parcela</th>
+                                                <th>Juros Gasto</th>
+                                                <th>Amortização Liq.</th>
+                                                <th>Saldo Dev.</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="table-body">
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </main>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
